@@ -1,0 +1,12 @@
+---
+title: "Awarded the Dissertation Completion Fellowship"
+date: "2025-04-23"
+description: "Recognized with the Dissertation Completion Fellowship supporting research on the genetics of cardiometabolic disease."
+image: /assets/images/social-card.png
+canonical-url: "https://alkhawaja95.github.io/news/2025-04-23-fellowship/"
+categories: [award, fellowship]
+---
+
+I was awarded the Dissertation Completion Fellowship supporting the final stages of my PhD research on the genetics of complex cardiometabolic diseases.
+
+The fellowship funds my stipend and provides dedicated time to complete ongoing single-cell genomics analyses, communicate the results, and bring the dissertation work toward completion.

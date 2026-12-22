@@ -1,0 +1,12 @@
+---
+title: "Short, specific milestone"
+date: "YYYY-MM-DD"
+description: "One sentence explaining why this update matters."
+categories: [research]
+draft: true
+---
+
+Briefly describe the milestone, your involvement, and its professional or scientific significance.
+
+<!-- Optional: add a relevant image and a verified external link. -->
+

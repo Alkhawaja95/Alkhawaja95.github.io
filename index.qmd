@@ -1,0 +1,116 @@
+---
+title: ""
+pagetitle: "Computational Genomics"
+description: "Bioinformatics PhD candidate building reproducible computational genomics workflows for complex disease research."
+page-layout: full
+image: /assets/images/social-card.png
+canonical-url: "https://alkhawaja95.github.io/"
+listing:
+  id: latest-news
+  contents: "news/*/index.qmd"
+  sort: "date desc"
+  type: default
+  max-items: 3
+  categories: false
+  sort-ui: false
+  filter-ui: false
+  fields: [title, date, description, categories]
+---
+
+::: {.hero}
+::: {.hero-copy}
+<p class="eyebrow">Computational genomics · Statistical genetics · Single-cell biology</p>
+
+# I turn genomic data into reproducible evidence.
+
+I’m Abdalla Alkhawaja, a Bioinformatics and Computational Biology PhD candidate at the Mohlke and Furey labs at UNC–Chapel Hill. I build scalable analysis workflows and work across disciplines to investigate how genetic variation shapes gene regulation and cardiometabolic disease.
+
+::: {.hero-actions}
+[Explore my work](projects/index.qmd){.button .button-primary}
+[Download résumé](assets/cv/abdalla-alkhawaja-resume.pdf){.button .button-secondary target="_blank"}
+:::
+:::
+
+::: {.hero-portrait}
+![](assets/images/abdalla-alkhawaja.webp){fig-alt="Portrait of Abdalla Alkhawaja outdoors" width="640" height="800" fetchpriority="high"}
+:::
+:::
+
+## Featured work
+
+::: {.featured-project}
+::: {.project-visual}
+![](assets/images/liver-multiomics.webp){fig-alt="Abstract visualization representing single-cell liver genomics" width="1200" height="429" loading="lazy"}
+:::
+
+::: {.project-summary}
+<p class="eyebrow">Published in AJHG · Case study</p>
+
+### Single-nucleus multiomic profiling of the human liver
+
+As co-first author alongside Dr. Kevin Currin in the Mohlke and Furey labs, I mapped expression and chromatin accessibility QTLs across six liver cell types using single-nucleus multiomics. We demonstrated that cell-type profiling captures regulatory events missed in bulk tissue, integrating these QTLs with GWAS signals to clarify how genetic variants drive cardiometabolic traits.
+
+`Single-cell genomics`{.tag} `R`{.tag} `Python`{.tag} `HPC`{.tag}
+
+[Read case study](projects/liver-single-cell-multiomics/index.qmd){.text-link} · [View publication](https://doi.org/10.1016/j.ajhg.2025.11.009){.text-link target="_blank"}
+:::
+:::
+
+## Experience at a glance
+
+::: {.experience-block}
+::: {.experience-heading}
+### Graduate Research Assistant
+
+**University of North Carolina at Chapel Hill**  
+2021–present
+:::
+
+::: {.experience-detail}
+- Build and improve genomics workflows spanning next-generation sequencing, GWAS integration, and single-cell analysis.
+- Collaborate across institutions and disciplines to study genetic effects on gene regulation in the human liver and adipose tissue.
+:::
+:::
+
+## Selected contributions
+
+::: {.publication-grid}
+::: {.publication-card}
+<p class="eyebrow">The American Journal of Human Genetics · 2026</p>
+
+### Liver single-nucleus multiome profiling reveals cell-type mechanisms for cardiometabolic traits
+
+An integrated single-nucleus analysis resolving cell-type regulatory mechanisms that connect liver biology with cardiometabolic traits.
+
+[View the publication](https://doi.org/10.1016/j.ajhg.2025.11.009){.text-link}
+:::
+
+::: {.publication-card}
+<p class="eyebrow">Genome Research · 2025</p>
+
+### Genetic effects on chromatin accessibility uncover mechanisms of liver gene regulation and quantitative traits
+
+A study of genetic effects on liver chromatin accessibility and their roles in gene regulation and complex quantitative traits.
+
+[View the publication](https://pmc.ncbi.nlm.nih.gov/articles/PMC12212085/){.text-link}
+:::
+
+::: {.publication-card}
+<p class="eyebrow">The American Journal of Human Genetics · 2024</p>
+
+### Liver eQTL meta-analysis illuminates potential molecular mechanisms of cardiometabolic traits
+
+A cross-study analysis identifying regulatory mechanisms that may connect genetic variation with cardiometabolic traits.
+
+[View the publication](https://doi.org/10.1016/j.ajhg.2024.07.017){.text-link}
+:::
+:::
+
+## News & activity
+
+Research updates, conference participation, awards, presentations, and other professional milestones.
+
+::: {#latest-news}
+:::
+
+[Browse all news](news/index.qmd){.text-link}

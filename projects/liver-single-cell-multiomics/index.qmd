@@ -1,0 +1,34 @@
+---
+title: "Single-cell multiomic profiling of the human liver"
+description: "Mapping expression and chromatin accessibility QTLs across six liver cell types using single-nucleus multiomics to uncover mechanisms for cardiometabolic traits."
+image: /assets/images/liver-multiomics.webp
+categories: [single-cell genomics, statistical genetics, computational biology]
+---
+
+## Overview
+
+As co-first author alongside Dr. Kevin Currin in the labs of Karen Mohlke and Terry Furey at UNC Genetics, we mapped expression and chromatin accessibility quantitative trait loci (eQTLs and caQTLs) across six human liver cell types using single-nucleus multiome technology.
+
+Our study demonstrates that single-nucleus multiomic profiling captures regulatory events often missed in bulk tissue analyses. By integrating these cell-type-resolved QTLs with relevant cardiometabolic genome-wide association study (GWAS) signals, we improved our understanding of the mechanisms connecting non-coding genetic variants to cardiometabolic traits.
+
+## My contribution
+
+As co-first author, I co-led the computational analyses, focusing on:
+
+- End-to-end processing and quality control of single-nucleus RNA-seq and ATAC-seq data from human liver tissue.
+- Unsupervised clustering and cell-type annotation across six primary liver cell types.
+- Quantitative trait locus mapping for gene expression (eQTL) and chromatin accessibility (caQTL) within each cell type.
+- Integration with cardiometabolic GWAS summary statistics.
+
+## Methods and technologies
+
+- **Technologies:** 10x Genomics Single-Cell Multiome (snRNA-seq + snATAC-seq)
+- **Computational Frameworks:** R, Python, Seurat, Signac, Bioconductor
+- **Statistical Genetics:** FastQTL, GWAS colocalization, enrichment analysis
+- **Infrastructure:** SLURM workload manager on UNC Longleaf HPC cluster
+
+## Outcome and publication
+
+This work was published in *The American Journal of Human Genetics* (AJHG, 2026):  
+[**Liver single-nucleus multiome profiling reveals cell-type mechanisms for cardiometabolic traits**](https://doi.org/10.1016/j.ajhg.2025.11.009).
+

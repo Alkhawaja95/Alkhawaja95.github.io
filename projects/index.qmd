@@ -1,0 +1,28 @@
+---
+title: "Selected work"
+pagetitle: "Selected Work"
+description: "Selected computational genomics work by Abdalla Alkhawaja."
+page-layout: full
+image: /assets/images/social-card.png
+canonical-url: "https://alkhawaja95.github.io/projects/"
+---
+
+I focus on analytical work that connects rigorous computation with meaningful biological questions. Detailed case studies describe my contribution without disclosing work that is not ready for public release.
+
+::: {.featured-project .project-page-card}
+::: {.project-visual}
+![](../assets/images/liver-multiomics.webp){fig-alt="Abstract visualization representing single-cell liver genomics" width="1200" height="429"}
+:::
+
+::: {.project-summary}
+<p class="eyebrow">Published in AJHG · Case study</p>
+
+## Single-cell multiomic profiling of the human liver
+
+As co-first author alongside Dr. Kevin Currin in the Mohlke and Furey labs, we mapped expression and chromatin accessibility QTLs across six liver cell types using single-nucleus multiomics. We demonstrated that cell-type profiling captures regulatory events missed in bulk tissue analyses, and by integrating these QTLs with GWAS signals, we uncovered mechanisms connecting genetic variants to cardiometabolic traits.
+
+`Single-cell genomics`{.tag} `R`{.tag} `Python`{.tag} `HPC`{.tag}
+
+[Read case study](liver-single-cell-multiomics/index.qmd){.text-link} · [View publication](https://doi.org/10.1016/j.ajhg.2025.11.009){.text-link target="_blank"}
+:::
+:::

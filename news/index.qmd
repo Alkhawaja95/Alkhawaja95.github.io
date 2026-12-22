@@ -1,0 +1,18 @@
+---
+title: "News & activity"
+pagetitle: "News & Activity"
+description: "Research updates, conference participation, awards, presentations, and professional milestones from Abdalla Alkhawaja."
+image: /assets/images/social-card.png
+canonical-url: "https://alkhawaja95.github.io/news/"
+listing:
+  contents: "*/index.qmd"
+  sort: "date desc"
+  type: default
+  categories: false
+  sort-ui: false
+  filter-ui: false
+  page-size: 10
+  fields: [title, date, description, categories]
+---
+
+A curated record of research, conference participation, awards, presentations, outreach, and major project milestones.

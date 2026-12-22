@@ -1,0 +1,25 @@
+---
+title: "Project title"
+description: "One-sentence project summary."
+draft: true
+categories: []
+---
+
+## Overview
+
+What was the project and why did it matter?
+
+## My contribution
+
+What did you personally own, decide, build, analyze, or communicate?
+
+## Methods and technologies
+
+Which methods and tools are important to understanding the work?
+
+## Outcome or current status
+
+What changed, what was learned, or where does the project stand?
+
+<!-- Add only useful optional sections: Context, Technical challenge, Collaborators, Workflow, Visualizations, Publications, Lessons learned. -->
+

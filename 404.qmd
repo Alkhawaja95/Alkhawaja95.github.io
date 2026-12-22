@@ -1,0 +1,10 @@
+---
+title: "Page not found"
+pagetitle: "Page Not Found"
+description: "The requested page could not be found."
+image: /assets/images/social-card.png
+---
+
+The page may have moved during the website rebuild or may no longer be available.
+
+[Return to the homepage](index.qmd){.button .button-primary}

@@ -1,0 +1,47 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - assets/
+    - robots.txt
+    - .nojekyll
+
+website:
+  title: "Abdalla Alkhawaja"
+  site-url: "https://alkhawaja95.github.io"
+  description: "Bioinformatics PhD candidate building reproducible computational genomics workflows for complex disease research."
+  image: assets/images/social-card.png
+  draft-mode: gone
+  search: false
+  open-graph:
+    locale: en_US
+  twitter-card: true
+  navbar:
+    pinned: true
+    title: "Abdalla Alkhawaja"
+    left:
+      - text: "Work"
+        href: projects/index.qmd
+      - text: "News"
+        href: news/index.qmd
+      - text: "Résumé"
+        href: assets/cv/abdalla-alkhawaja-resume.pdf
+    right:
+      - text: "Connect"
+        href: connect.qmd
+
+format:
+  html:
+    theme:
+      - default
+      - styles.scss
+    toc: false
+    anchor-sections: false
+    smooth-scroll: true
+    link-external-newwindow: true
+    html-math-method: plain
+    code-copy: false
+    code-link: false
+    include-in-header: _includes/person-schema.html
+
+lang: en
