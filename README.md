@@ -105,7 +105,11 @@ Create a production build with:
   quarto render
 ```
 
-The generated site is written to `_site/`. To inspect that exact build locally, serve it from the repository root:
+The generated site is written to `_site/`.
+
+The `project.render` list in `_quarto.yml` includes `**/*.qmd` before excluding `test_website/**`. Keep the inclusion pattern: an exclusion-only list produces an empty site without an `index.html`, even when Quarto reports success.
+
+To inspect that exact build locally, serve it from the repository root:
 
 ```bash
 python3 -m http.server 8000 --directory _site
@@ -127,5 +131,7 @@ They are covered by `.gitignore`. If a fresh rebuild is needed, delete only `_si
 ## Deployment
 
 The workflow in `.github/workflows/publish.yml` renders the project and deploys `_site/` to GitHub Pages whenever `main` is updated. In the GitHub repository settings, set **Pages → Source** to **GitHub Actions**.
+
+The workflow verifies that the homepage and résumé exist before uploading the site. If Pages is set to **Deploy from a branch**, GitHub also runs a separate deployment of the unrendered source; switch the source to **GitHub Actions** so only the Quarto workflow publishes the site.
 
 The intended repository name is `Alkhawaja95.github.io`, which publishes at <https://alkhawaja95.github.io>.
