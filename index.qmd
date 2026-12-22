@@ -21,9 +21,9 @@ listing:
 ::: {.hero-copy}
 <p class="eyebrow">Computational genomics · Statistical genetics · Single-cell biology</p>
 
-# I turn genomic data into reproducible evidence.
+# I turn genomic data into reproducible evidence
 
-I’m Abdalla Alkhawaja, a Bioinformatics and Computational Biology PhD candidate at the Mohlke and Furey labs at UNC–Chapel Hill. I build scalable analysis workflows and work across disciplines to investigate how genetic variation shapes gene regulation and cardiometabolic disease.
+I’m Abdalla Alkhawaja, a Bioinformatics and Computational Biology PhD candidate at the [Mohlke Lab](https://mohlke.web.unc.edu) and the [Furey Lab](https://fureylab.web.unc.edu) at UNC–Chapel Hill. I build scalable analysis workflows and work across disciplines to investigate how genetic variation shapes gene regulation in cardiometabolic disease.
 
 ::: {.hero-actions}
 [Explore my work](projects/index.qmd){.button .button-primary}
@@ -40,7 +40,7 @@ I’m Abdalla Alkhawaja, a Bioinformatics and Computational Biology PhD candidat
 
 ::: {.featured-project}
 ::: {.project-visual}
-![](assets/images/liver-multiomics.webp){fig-alt="Abstract visualization representing single-cell liver genomics" width="1200" height="429" loading="lazy"}
+![](assets/images/liver-umap.webp){fig-alt="UMAP showing cell types in the human liver" width="960" height="572" loading="lazy"}
 :::
 
 ::: {.project-summary}

@@ -11,7 +11,7 @@ I focus on analytical work that connects rigorous computation with meaningful bi
 
 ::: {.featured-project .project-page-card}
 ::: {.project-visual}
-![](../assets/images/liver-multiomics.webp){fig-alt="Abstract visualization representing single-cell liver genomics" width="1200" height="429"}
+![](../assets/images/liver-umap.webp){fig-alt="UMAP showing cell types in the human liver" width="960" height="572"}
 :::
 
 ::: {.project-summary}
